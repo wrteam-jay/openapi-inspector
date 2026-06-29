@@ -1,0 +1,32 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "openapi-inspector",
+  "version": "1.1.0",
+  "description": "Filter and inspect OpenAPI 3.x specs without loading the full JSON into context. Drop api.json in your project root and use /api to query it.",
+  "author": {
+    "name": "Jay Parmar",
+    "url": "https://github.com/wrteam-jay"
+  },
+  "repository": "https://github.com/wrteam-jay/openapi-inspector",
+  "keywords": ["openapi", "api", "rest", "swagger", "inspector", "diff"],
+  "skills": [
+    {
+      "name": "api",
+      "path": "skills/api/SKILL.md",
+      "description": "Filter OpenAPI endpoints by tag, method, path, keyword, or operationId. Diff two API versions."
+    },
+    {
+      "name": "api-init",
+      "path": "skills/api-init/SKILL.md",
+      "description": "Initialize openapi-inspector for a project — appends usage block to CLAUDE.md."
+    }
+  ],
+  "scripts": [
+    {
+      "name": "parse_api",
+      "path": "scripts/parse_api.py",
+      "runtime": "python3",
+      "description": "OpenAPI 3.x filter/parser/differ — human-readable endpoint summaries for LLM consumption"
+    }
+  ]
+}
